@@ -18,7 +18,7 @@ estado = {
 
 USUARIOS = {
     "A1-B2-C3-D4": {"nombre": "Juan Perez", "nit": "1234567"},
-    "BB58470C": {"nombre": "Pablo Escobar", "nit": "6842560"}
+    "BB5847C": {"nombre": "Pablo Escobar", "nit": "6842560"}
 }
 
 # --- RUTAS WEB (HTML/JS/CSS) ---
@@ -89,4 +89,5 @@ def send_amount():
 if __name__ == '__main__':
     # Render asigna el puerto automáticamente en la variable de entorno PORT
     port = int(os.environ.get('PORT', 5000))
+
     app.run(host='0.0.0.0', port=port)
