@@ -1,0 +1,21 @@
+:root{--bg:#071a28;--card:#082632;--accent:#06b6d4;--ok:#22c55e;--err:#ef4444;--mut:#9fc7db;color-scheme:dark}
+  body{margin:0;background:linear-gradient(135deg,var(--bg),#041423);font-family:Inter,system-ui,Arial,sans-serif;color:#e8f7ff;display:flex;align-items:center;justify-content:center;height:100vh;padding:18px}
+  .container{width:min(880px,98vw);max-width:980px}
+  .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(0,0,0,0.06));border-radius:14px;padding:20px;border:1px solid rgba(255,255,255,0.06);box-shadow:0 14px 40px rgba(0,0,0,0.6)}
+  h1{margin:0;font-size:26px} p.lead{margin:6px 0 16px;color:var(--mut)}
+  .row{display:flex;gap:12px;flex-wrap:wrap}
+  .left{flex:1;min-width:260px} .right{width:360px}
+  .box{background:rgba(255,255,255,0.02);padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.03)}
+  .big{font-size:18px;font-weight:700} .mut{color:var(--mut)}
+  .status{display:flex;align-items:center;gap:12px;padding:12px;border-radius:10px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.03)}
+  .dot{width:12px;height:12px;border-radius:50%}
+  .dot.ok{background:var(--ok)} .dot.err{background:var(--err)} .dot.idle{background:#64748b}
+  .btn{padding:12px 14px;border-radius:12px;border:none;background:var(--accent);color:#022;cursor:pointer;font-weight:800}
+  .btn.warn{background:#f59e0b;color:#1a1000} .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:#dff5ff}
+  .meter{height:18px;border-radius:10px;background:rgba(255,255,255,0.03);overflow:hidden;margin-top:8px}
+  .fill{height:100%;width:0%;background:linear-gradient(90deg,#06b6d4,#22c55e);transition:width .3s}
+  .alert{background:rgba(239,68,68,0.12);border:1px solid rgba(239,68,68,0.25);padding:12px;border-radius:10px;color:#ffdede;margin-bottom:10px}
+  .kbd{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+  .key{padding:18px;border-radius:10px;background:rgba(255,255,255,0.03);text-align:center;font-size:20px;cursor:pointer}
+  .inputnum{width:100%;padding:12px;font-size:20px;border-radius:10px;border:1px solid rgba(255,255,255,0.06);background:#081a26;color:#e8f7ff}
+  footer{margin-top:14px;text-align:center;color:#8fbddb;font-size:13px}

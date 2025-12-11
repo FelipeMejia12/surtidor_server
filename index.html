@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Surtidor · Autenticación RFID</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>Estación de Carga</h1>
+      <p class="lead">Esperando lectura</p>
+
+      <div class="row">
+        <div class="left">
+          <div id="alertBox" class="alert" style="display:none">⚠️ </strong> tarjeta no autorizada.</div>
+
+          <div class="box status" style="margin-bottom:12px">
+            <div style="display:flex;flex-direction:column">
+              <div class="mut">Última lectura</div>
+              <div id="lastRead" class="big">—</div>
+            </div>
+            <div style="margin-left:auto;text-align:right">
+              <div class="mut">Estado</div>
+              <div id="authState" class="big">Esperando</div>
+            </div>
+          </div>
+
+          <div class="box" style="margin-bottom:12px">
+            <div class="mut">Usuario autorizado (guardado)</div>
+            <div id="savedUser" class="big">—</div>
+            <div class="mut" style="margin-top:6px">NIT: <span id="savedNIT">—</span></div>
+          </div>
+
+          <div class="box">
+            <div class="mut">Progreso de carga</div>
+            <div class="meter"><div id="meter" class="fill"></div></div>
+            <div class="mut" style="margin-top:6px">Avance: <span id="pct">0</span>%</div>
+          </div>
+        </div>
+
+        <div class="right">
+          <div class="box">
+            <div class="mut">Control</div>
+            <div style="margin-top:10px">
+              <button id="simulateOk" class="btn ghost" style="width:100%;margin-bottom:8px">Forzar autorización (solo pruebas)</button>
+              <button id="startFuel" class="btn" style="width:100%;margin-bottom:8px">Ir a panel de carga</button>
+              <button id="resetBtn" class="btn ghost" style="width:100%">Reset</button>
+            </div>
+          </div>
+
+          <div class="box" style="margin-top:12px">
+            <div class="mut">Ingresar cantidad a cargar en Bs.</div>
+            <input id="amountInput" class="inputnum" placeholder="0.00" readonly />
+            <div class="kbd" id="keypad">
+              <div class="key">1</div><div class="key">2</div><div class="key">3</div>
+              <div class="key">4</div><div class="key">5</div><div class="key">6</div>
+              <div class="key">7</div><div class="key">8</div><div class="key">9</div>
+              <div class="key">0</div><div class="key">.</div><div class="key" id="del">⌫</div>
+            </div>
+            <button id="sendAmount" class="btn" style="margin-top:10px;width:100%">Cargar</button>
+          </div>
+        </div>
+      </div>
+
+      <footer>creado por: Carlo Felipe Andree Mejia Morales</footer>
+    </div>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
